@@ -44,7 +44,7 @@ export default class App extends Component<{}> {
         return (
             <View style={styles.container}>
                 <Mapir
-                    accessToken={'YOUR ACCESS TOKEN'}
+                    apiKey={'YOUR API KEY'}
                     zoomLevel={13}
                     centerCoordinate={[51.422548, 35.732573]}
                     showUserLocation={true}
@@ -133,7 +133,7 @@ export default class App extends Component<{}> {
         return (
             <View style={styles.container}>
                 <Mapir
-                    accessToken={'YOUR_ACCESS_TOKEN'}
+                    apiKey={'YOUR_API_KEY'}
                     zoomLevel={13}
                     centerCoordinate={[51.422548, 35.732573]}
                     showUserLocation={true}
@@ -218,13 +218,13 @@ export default class App extends Component<{}> {
         return (
             <View style={styles.container}>
                 <Mapir
-                    accessToken={'YOUR_ACCESS_TOKEN'}
+                    apiKey={'YOUR_API_Key'}
                     zoomLevel={13}
                     centerCoordinate={[51.422548, 35.732573]}
                     showUserLocation={true}
                     style={styles.container}>
                     <Mapir.RasterSource
-			            accessToken={'YOUR_ACCESS_TOKEN'}>
+			            apiKey={'YOUR_API_KEY'}>
                         <Mapir.RasterLayer id="shiveh-layer"/>
                     </Mapir.RasterSource>
                     <Mapir.Marker
